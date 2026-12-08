@@ -1,6 +1,21 @@
 # Installation
 
-Zipper requires Jellyfin Server and Web **12.0.0** and [File Transformation](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation) **3.0.1.0**. Users need Jellyfin's download permission and access to the selected media.
+Zipper targets Jellyfin **12.0.0** as its minimum. Install [File Transformation](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation) for your version of Jellyfin. Users need Jellyfin's download permission and access to the selected media.
+
+### Verified combinations
+
+Zipper development commit `9e3dc44` was tested with matching official Jellyfin Server and Web versions. These checks cover browser downloads, not installation through the plugin catalog.
+
+| Jellyfin Server and Web | File Transformation | Browser downloads verified |
+| --- | --- | --- |
+| 12.0.0 | 3.0.1.0 | Movie ZIP |
+| 12.0.0 | 3.0.3.0 | Movie ZIP, season ZIP, and series ZIP filtered to one season |
+| 12.1.0 | 3.0.3.0 | Movie ZIP |
+| 12.2.0 | 3.0.3.0 | Movie ZIP |
+| 12.3.0 | 3.0.3.0 | Movie ZIP |
+| 12.4.0 | 3.0.3.0 | Movie ZIP, season ZIP, and series ZIP filtered to one season |
+
+Use the File Transformation build packaged for your Jellyfin version; the File Transformation version number alone does not identify that build.
 
 For an unreleased version, [build from source](../CONTRIBUTING.md#building) and install manually.
 
@@ -12,7 +27,7 @@ For an unreleased version, [build from source](../CONTRIBUTING.md#building) and 
    https://www.iamparadox.dev/jellyfin/plugins/manifest.json
    ```
 
-2. Install File Transformation **3.0.1.0**, then restart Jellyfin.
+2. Install the File Transformation build for your Jellyfin version, then restart Jellyfin.
 3. Add the Zipper repository:
 
    ```text
@@ -44,4 +59,4 @@ Administrators can change package and concurrency limits under **Dashboard → P
 - **The package exceeds a limit:** select fewer seasons or tracks, or ask the administrator to review the limits.
 - **A transfer was interrupted:** retry from Downloads and discard the incomplete ZIP.
 
-The interface is for Jellyfin Web. Native apps and other Jellyfin versions have not been verified.
+The interface is for Jellyfin Web. Native apps and combinations not listed above have not been verified.

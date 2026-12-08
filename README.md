@@ -15,7 +15,7 @@ Zipper adds **Download ZIP** to Jellyfin Web's media menus. Choose what to inclu
 
 ## Getting started
 
-Requires **Jellyfin Server and Web 12.0.0** and [File Transformation](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation) **3.0.1.0**.
+Requires **Jellyfin Server and Web 12.0.0 or later** and a [File Transformation](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation) build for your Jellyfin version. See the verified combinations in the installation guide.
 
 See the [installation guide](docs/installation.md).
 
